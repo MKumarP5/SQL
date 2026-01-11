@@ -1,0 +1,16 @@
+Date,Region,Product_ID,Sales_Rep,Units_Sold,Unit_Price,Discount,Target,Customer_Segment
+2025-06-26,West,P108,Divya,126,92,0.0,9507,Retail
+2025-03-05,Central,P105,Ravi,62,71,0.1,7584,Corporate
+2025-04-27,West,P106,Suresh,147,164,0.1,7876,Corporate
+2025-12-14,South,P107,Divya,86,80,0.1,8688,Retail
+2025-09-19,South,P108,Anita,59,95,0.1,8954,Corporate
+2025-03-21,East,P107,Kiran,78,67,0.15,6903,Online
+2025-04-12,South,P105,Anita,75,109,0.1,6642,Retail
+2025-10-18,East,P101,Anita,110,52,0.1,8036,Corporate
+2025-04-07,North,P101,Kiran,134,155,0.15,9586,Online
+2025-10-16,Central,P103,Ravi,56,90,0.05,7084,Corporate
+2025-10-02,South,P102,Kiran,64,54,0.1,4708,Online
+2025-01-04,West,P107,Kiran,110,99,0.15,4279,Online
+2025-04-17,North,P107,Kiran,142,192,0.05,7549,Corporate
+2025-06-09,East,P102,Divya,115,67,0.1,6615,Corporate
+2025-12-02,South,P104,Anita,132,73,0.05,5098,Retail
